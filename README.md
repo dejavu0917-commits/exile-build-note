@@ -34,9 +34,9 @@ This product isn't affiliated with or endorsed by Grinding Gear Games in any way
 [최신 버전 받기](https://github.com/dejavu0917-commits/exile-build-note/releases/latest)에서 `ExileBuildNote-Setup.exe`를 받아 실행하세요. 한 번 설치하면 다음 버전부터는 앱이 알려 주고, 단추 한 번으로 업데이트돼요.
 
 <!-- 신뢰 -->
-**최신: v1.2.53 · 안정판(Stable)**. 앞으로 작은 수정은 묶어서 안정판으로 배포합니다.
+**최신: v1.2.54 · 안정판(Stable)**. 앞으로 작은 수정은 묶어서 안정판으로 배포합니다.
 
-- **SHA-256** (`ExileBuildNote-Setup.exe` v1.2.53): `b68f4fda34079c7f4505a59a58f72113fa7aac19a1458ab4d1c6ea704ab37bda`
+- **SHA-256** (`ExileBuildNote-Setup.exe` v1.2.54): `5b9bae27f7a61b52bc6928eff789db3f424cd4916edac9f695f76cd9af6b96d2`
   받은 파일이 이 해시와 같으면 변경되지 않은 정품이에요. PowerShell에서 `Get-FileHash ExileBuildNote-Setup.exe`로 확인할 수 있어요.
 - **설치 경고**: 코드 서명이 없는 개인 제작 설치 파일이라 Windows SmartScreen("PC 보호" 창)이나 백신이 경고할 수 있어요. 이 저장소에서 받았고 해시가 같으면 `추가 정보` → `실행`으로 설치하면 돼요.
 - **개인정보**: 계정과 비밀번호는 요구하지도 모으지도 않아요. 게임 로그(Client.txt)는 내 PC에서 읽기만 하고 밖으로 보내지 않아요.
@@ -77,6 +77,7 @@ This product isn't affiliated with or endorsed by Grinding Gear Games in any way
 
 ## 새 소식 (1.1.8 다음부터)
 
+- **1.2.54**: Ctrl+C를 누른 손가락이 Ctrl에 남아 있어도 F2로 시세 카드가 열려요 (실게임 확인 전)
 - **1.2.53**: 시세 보기 기본 키가 F2로 바뀌었어요. 게임에서 물건에 Ctrl+C, 그다음 F2를 누르면 열리고 한 번 더 누르면 닫혀요. F2는 게임 창이 앞일 때만 들어요. 예전 기본 키를 쓰던 분은 저절로 바뀌고, 직접 바꾼 키는 그대로예요 (실게임 확인 전)
 - **1.2.52**: 시세 보는 방법이 Ctrl+C 다음 Ctrl+Alt+D(1.2.53부터 F2)로 바뀌었어요. 클립보드는 키나 단추를 누를 때만 한 번 읽고, 저절로 읽던 방식은 없앴어요 (실게임 확인 전)
 - **1.2.51**: [군대]가 게임 창이 있는 모니터 한 대만 한 번 찍어요. 게임 창을 못 찾으면 찍지 않아요 / 하는 일과 하지 않는 일, 이용 안내를 위쪽에 적었어요 (실게임 확인 전)
